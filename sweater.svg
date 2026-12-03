@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 580" role="img" aria-labelledby="title desc">
+<title id="title">Sweater Kuromi gửi em bé FCC</title><desc id="desc">Áo len màu kem, mũi đan nhỏ, cổ bo tròn và họa tiết Kuromi tím hồng dễ thương.</desc>
+<defs>
+ <linearGradient id="wool" x1="0" y1="0" x2="1" y2=".9"><stop stop-color="#fff9ed"/><stop offset=".44" stop-color="#eee7dd"/><stop offset=".75" stop-color="#faf3e9"/><stop offset="1" stop-color="#d9cfc7"/></linearGradient>
+ <linearGradient id="rib" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#eee4d9"/><stop offset="1" stop-color="#d8cdc4"/></linearGradient>
+ <radialGradient id="patch"><stop stop-color="#f5e9fa"/><stop offset="1" stop-color="#dacde7" stop-opacity=".65"/></radialGradient>
+ <linearGradient id="hood" x1="0" x2="1" y2="1"><stop stop-color="#383143"/><stop offset="1" stop-color="#1d1b28"/></linearGradient>
+ <pattern id="knit" width="12" height="14" patternUnits="userSpaceOnUse"><path d="M1 1Q6 3 6 11Q6 3 11 1M1 8Q5 10 6 14Q7 10 11 8" fill="none" stroke="#b9aa9d" stroke-width=".8" opacity=".32"/></pattern>
+ <pattern id="ribLines" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M2 0V8M5 0V8" stroke="#b7a79a" stroke-opacity=".38" stroke-width="1"/></pattern>
+ <path id="shape" d="M205 74Q300 108 395 74L444 93Q466 104 480 132L547 286Q558 308 546 320L503 341Q484 347 474 329L422 241L428 478Q429 498 409 503Q300 519 191 503Q171 499 173 478L178 241L126 329Q115 347 97 341L54 320Q42 308 53 286L120 132Q135 104 156 93Z"/>
+ <clipPath id="outline"><use href="#shape"/></clipPath>
+ <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+ <g id="flake" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M0-11V11M-9.5-5.5L9.5 5.5M-9.5 5.5L9.5-5.5M-3-7L0-4L3-7M-3 7L0 4L3 7"/></g>
+ <g id="heart"><path d="M0 4C-18-7-11-19 0-10C11-19 18-7 0 4Z" fill="currentColor"/></g>
+</defs>
+<ellipse cx="301" cy="518" rx="132" ry="14" fill="#1b3456" opacity=".1" filter="url(#soft)"/>
+<use href="#shape" fill="url(#wool)" stroke="#d9cfc6" stroke-width="2"/>
+<g clip-path="url(#outline)">
+ <path d="M174 130Q210 212 183 482M426 131Q393 224 420 486" fill="none" stroke="#c6b9ab" stroke-width="18" opacity=".17" filter="url(#soft)"/>
+ <path d="M141 143L73 303M458 144L525 303" fill="none" stroke="#fffdf5" stroke-width="23" opacity=".55" filter="url(#soft)"/>
+ <rect width="600" height="550" fill="url(#knit)"/>
+ <path d="M151 114Q177 126 198 151M448 114Q424 127 402 151" stroke="#baa99b" stroke-width="2" stroke-dasharray="2 4" opacity=".55" fill="none"/>
+ <path d="M179 231Q188 359 183 467M421 231Q412 354 420 467" stroke="#cbbeb1" stroke-width="1.6" fill="none"/>
+ <path d="M170 469Q299 482 432 469V518H169Z" fill="url(#rib)"/><path d="M170 469Q299 482 432 469V518H169Z" fill="url(#ribLines)"/>
+ <path d="M43 283L136 325L115 363L28 319Z" fill="url(#rib)"/><path d="M43 283L136 325L115 363L28 319Z" fill="url(#ribLines)" transform="rotate(0)"/>
+ <path d="M557 283L464 325L485 363L572 319Z" fill="url(#rib)"/><path d="M557 283L464 325L485 363L572 319Z" fill="url(#ribLines)"/>
+ <g color="#9f8bb8" opacity=".75"><use href="#flake" transform="translate(124 207) rotate(-20)"/><use href="#flake" transform="translate(477 206) rotate(20)"/><use href="#heart" transform="translate(103 253) scale(.65) rotate(-15)"/><use href="#heart" transform="translate(496 254) scale(.65) rotate(15)"/><use href="#heart" transform="translate(218 410) scale(.55)"/><use href="#heart" transform="translate(383 410) scale(.55)"/></g>
+ <g color="#b6a0c8" opacity=".7"><use href="#flake" transform="translate(224 173) scale(.7)"/><use href="#flake" transform="translate(379 174) scale(.7)"/><use href="#heart" transform="translate(168 165) scale(.65)"/><use href="#heart" transform="translate(432 165) scale(.65)"/></g>
+</g>
+<path d="M244 64Q300 91 356 64L386 80Q377 128 300 130Q223 128 214 80Z" fill="url(#rib)" stroke="#d3c5b8" stroke-width="2"/>
+<path d="M244 65Q300 90 356 65Q348 104 300 106Q252 104 244 65Z" fill="#c0b4b0"/>
+<path d="M246 68Q300 92 354 68Q345 95 300 97Q255 95 246 68Z" fill="#a79cac" opacity=".55"/>
+<g stroke="#b9ab9d" stroke-width="1.5" opacity=".65"><path d="M224 85L235 105M234 82L244 111M245 84L252 117M257 89L262 120M270 93L274 123M284 96L286 125M299 97V126M314 96L312 125M329 94L325 123M343 90L338 120M355 84L349 115M367 81L357 107M377 85L367 102"/></g>
+<ellipse cx="300" cy="294" rx="113" ry="118" fill="url(#patch)"/>
+<ellipse cx="300" cy="377" rx="59" ry="9" fill="#9277a3" opacity=".13"/>
+<!-- Embroidered Kuromi: black jester hood, white face and pink skull. -->
+<path d="M235 221L190 151Q181 131 195 137L272 186Q299 173 327 186L405 137Q419 130 410 151L366 222Q395 250 383 296Q378 316 352 328L248 328Q220 317 216 294Q204 252 235 221Z" fill="url(#hood)" stroke="#574664" stroke-width="2"/>
+<circle cx="190" cy="139" r="11" fill="#9c7cb4"/><circle cx="409" cy="139" r="11" fill="#9c7cb4"/>
+<path d="M234 239Q248 211 277 222Q300 236 323 222Q354 211 368 239Q386 265 363 295Q340 323 300 320Q260 323 237 295Q216 266 234 239Z" fill="#fff9f5" stroke="#d4c3d7" stroke-width="1.5"/>
+<path d="M267 256Q276 248 282 256M319 256Q326 248 335 256" stroke="#312736" stroke-width="3" fill="none" stroke-linecap="round"/>
+<ellipse cx="276" cy="265" rx="5" ry="9" fill="#2d2632"/><ellipse cx="326" cy="265" rx="5" ry="9" fill="#2d2632"/>
+<path d="M271 259L266 256M330 259L336 256" stroke="#2d2632" stroke-width="2.5" stroke-linecap="round"/>
+<ellipse cx="252" cy="281" rx="12" ry="5" fill="#e7b0c8" opacity=".8"/><ellipse cx="349" cy="281" rx="12" ry="5" fill="#e7b0c8" opacity=".8"/>
+<path d="M296 280Q300 276 304 280Q304 284 300 285Q296 284 296 280" fill="#d7a0bb"/>
+<path d="M292 294Q300 301 309 292" fill="none" stroke="#5b405d" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(300 206)"><path d="M-20 0C-20-22 20-22 20 0Q20 11 10 14L10 20H-10V14Q-20 11-20 0" fill="#e9a5c9"/><ellipse cx="-8" cy="0" rx="4.5" ry="5.5" fill="#49354f"/><ellipse cx="8" cy="0" rx="4.5" ry="5.5" fill="#49354f"/><path d="M0 7L-3 11H3Z" fill="#49354f"/><path d="M-4 14V19M4 14V19" stroke="#a46796" stroke-width="1.4"/></g>
+<path d="M264 317Q249 336 261 359Q277 375 300 375Q326 375 340 358Q351 335 335 317Q301 330 264 317" fill="#332b40"/>
+<ellipse cx="300" cy="348" rx="20" ry="22" fill="#fff8f4"/>
+<ellipse cx="265" cy="365" rx="20" ry="11" transform="rotate(-18 265 365)" fill="#fff8f4" stroke="#cdbdd1"/>
+<ellipse cx="336" cy="365" rx="20" ry="11" transform="rotate(18 336 365)" fill="#fff8f4" stroke="#cdbdd1"/>
+<ellipse cx="253" cy="331" rx="12" ry="8" transform="rotate(-25 253 331)" fill="#fff8f4"/>
+<ellipse cx="348" cy="331" rx="12" ry="8" transform="rotate(25 348 331)" fill="#fff8f4"/>
+<path d="M252 314Q230 301 231 320Q230 336 252 325Q272 339 273 321Q273 303 252 314" fill="#b295cd" stroke="#9478ae" stroke-width="1.3"/><ellipse cx="252" cy="320" rx="6" ry="7" fill="#c4a8dc"/>
+<text x="300" y="419" font-family="system-ui,sans-serif" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="5" fill="#9882a9">KUROMI</text>
+<path d="M258 437Q300 446 342 437" fill="none" stroke="#baa7c9" stroke-width="1.5" stroke-dasharray="2 4"/>
+<rect x="359" y="481" width="36" height="20" rx="2" fill="#f9f2e8" stroke="#cdbfb5"/><text x="377" y="495" text-anchor="middle" font-size="8" font-family="system-ui,sans-serif" fill="#a18aaa" letter-spacing="1.2">FCC ♡</text>
+</svg>

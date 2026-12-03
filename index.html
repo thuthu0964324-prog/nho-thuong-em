@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="vi">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="theme-color" content="#203c60">
+ <meta name="description" content="Một chiếc sweater Kuromi, một tấm thiệp nhỏ và thật nhiều nhớ thương gửi em bé FCC.">
+ <title>Nhớ thương em · Một chiếc ôm mùa đông</title>
+ <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div class="aurora" aria-hidden="true"></div><div class="moon-glow" aria-hidden="true"></div>
+ <div class="snow-hill hill-back" aria-hidden="true"></div><div class="snow-hill hill-front" aria-hidden="true"></div>
+ <canvas id="snow" aria-hidden="true"></canvas>
+ <button id="music-toggle" class="music-toggle" aria-label="Bật nhạc Love" aria-pressed="false" type="button"><span aria-hidden="true">♪</span></button>
+ <main>
+  <header class="intro">
+   <p class="eyebrow">MỘT MÓN QUÀ DÀNH RIÊNG CHO EM BÉ FCC</p>
+   <h1 id="headline">Một chiếc ôm,<br>gửi vào mùa đông.</h1>
+   <p id="subtitle" class="subtitle">Món quà nhỏ, gói bằng thật nhiều nhớ thương.</p>
+  </header>
+  <section class="gift-scene" id="gift-scene" aria-label="Hộp quà mùa đông">
+   <div class="star star-one" aria-hidden="true">✧</div><div class="star star-two" aria-hidden="true">✦</div><div class="star star-three" aria-hidden="true">✧</div>
+   <div class="gift-shadow" aria-hidden="true"></div>
+   <div class="closed-gift" id="closed-gift">
+    <button class="gift" id="gift" type="button" aria-label="Mở hộp quà dành cho em bé FCC" aria-expanded="false" aria-controls="reveal">
+     <span class="gift-base"><span class="front-ribbon"></span><span class="gift-specks"></span><span class="gift-label">for my little love <i>♡</i></span></span>
+     <span class="gift-lid"><span class="lid-ribbon"></span><span class="bow bow-left"></span><span class="bow bow-right"></span><span class="bow-knot"></span><span class="ribbon-tail left-tail"></span><span class="ribbon-tail right-tail"></span></span>
+     <span class="gift-tag">FCC <span>♡</span></span>
+    </button>
+    <p class="gift-hint"><span aria-hidden="true">☝</span> Chạm vào món quà nhỏ</p>
+   </div>
+   <div class="reveal" id="reveal" hidden>
+    <div class="sweater-wrap">
+     <div class="sweater-halo" aria-hidden="true"></div>
+     <img class="sweater" src="sweater.svg" alt="Chiếc sweater màu kem mềm mại, họa tiết Kuromi, trái tim tím và những mũi len nhỏ" width="600" height="580">
+     <span class="tiny-heart heart-one" aria-hidden="true">♡</span><span class="tiny-heart heart-two" aria-hidden="true">✧</span>
+    </div>
+    <button class="envelope" id="read-letter" type="button" aria-label="Đọc tấm thiệp Nhớ thương em">
+     <span class="envelope-back"></span><span class="letter-peek"><b>Nhớ thương em</b><small>Một chút yêu thương từ xã thúi ♡</small></span><span class="envelope-front"></span><span class="envelope-flap"></span><span class="heart-seal" aria-hidden="true">♥</span><span class="letter-caption">Một tấm thiệp nhỏ cho em <span aria-hidden="true">↗</span></span>
+    </button>
+   </div>
+  </section>
+  <footer><span id="footer-note">GÓI GHÉM MỘT CHÚT ẤM ÁP, ĐỂ MÙA ĐÔNG THƯƠNG EM HƠN.</span><button id="rewrap" type="button" hidden>Gói quà lại <span aria-hidden="true">↶</span></button></footer>
+ </main>
+ <div id="sparkles" aria-hidden="true"></div>
+ <dialog id="letter" aria-labelledby="letter-title">
+  <article class="letter-card">
+   <button class="close-letter" id="close-letter" type="button" aria-label="Cất tấm thiệp">×</button>
+   <span class="card-snow snow-corner" aria-hidden="true">❄</span><span class="card-snow snow-bottom" aria-hidden="true">✧</span>
+   <div class="card-kicker">GỬI EM BÉ CỦA XÃ</div>
+   <h2 id="letter-title">Nhớ thương em</h2><div class="heart-divider" aria-hidden="true">· · ♡ · ·</div>
+   <div class="letter-body">
+    <p>Ông chã hỏng về tặng áo cho em bé được, mong em bé sẽ thích chiếc áo này.</p>
+    <p>Chúc em bé của xã sẽ hong muộn phiền, stress hay áp lực quá nhé, ông xã chúc em bé mọi thứ đều như ý và học thiệt là tốt đạt tuyệt đỉnh super saiyan luôn hehehehe.</p>
+    <p>Yêu cục cưng, cục vàng, cục bạc, cục kim cương, em bé đáng yêu xinh đẹp dễ thương của xã thúi lắm.</p>
+    <p class="last-wish">Thương em em bé FCC của xã.</p>
+   </div>
+   <div class="signature">Xã thúi của em <span aria-hidden="true">♡</span></div>
+   <div class="card-stamp" aria-hidden="true"><span>♡</span><small>WITH LOVE</small></div>
+  </article>
+ </dialog>
+ <audio id="music" src="love.m4a" preload="auto" autoplay loop></audio>
+ <script src="app.js" defer></script>
+</body>
+</html>
