@@ -1,6 +1,6 @@
 const $=id=>document.getElementById(id);
 const scene=$('gift-scene'),gift=$('gift'),reveal=$('reveal'),letter=$('letter'),music=$('music');
-let opening=false,opened=false,openTimer=null,musicWanted=true,muted=false;
+let opening=false,opened=false,openTimer=null,musicWanted=false,muted=false,unlocked=false;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function syncMusic(){
@@ -12,11 +12,17 @@ function syncMusic(){
 async function playMusic(){if(!musicWanted||muted)return;try{music.muted=false;await music.play()}catch{}syncMusic()}
 music.volume=.7;music.loop=true;
 music.addEventListener('play',syncMusic);music.addEventListener('pause',syncMusic);
-playMusic();
-const unlockMusic=event=>{if(!event.target.closest?.('#music-toggle'))playMusic()};
-document.addEventListener('pointerdown',unlockMusic,{capture:true});
-document.addEventListener('click',unlockMusic,{capture:true});
-document.addEventListener('keydown',unlockMusic,{capture:true});
+$('unlock-heart').addEventListener('click',()=>{
+ if(unlocked)return;unlocked=true;musicWanted=true;playMusic();
+ $('unlock-heart').disabled=true;$('entrance').classList.add('unlocking');
+ $('entrance-note').textContent='Mở được rồi… em bé coi chừng nha!';
+ setTimeout(()=>{$('snow-throw').hidden=false},reduced?0:450);
+ setTimeout(()=>{
+  $('entrance').hidden=true;$('gift-content').hidden=false;$('music-toggle').hidden=false;
+  gift.focus({preventScroll:true});
+ },reduced?350:1750);
+ setTimeout(()=>{$('snow-throw').hidden=true},reduced?700:3200);
+});
 $('music-toggle').addEventListener('click',async()=>{
  if(music.paused){muted=false;musicWanted=true;await playMusic()}
  else{muted=!muted;music.muted=muted;syncMusic()}

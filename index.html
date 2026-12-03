@@ -6,14 +6,38 @@
  <meta name="theme-color" content="#203c60">
  <meta name="description" content="Một chiếc sweater Kuromi, một tấm thiệp nhỏ và thật nhiều nhớ thương gửi em bé FCC.">
  <title>Nhớ thương em · Một chiếc ôm mùa đông</title>
- <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css">
+ <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css?v=2"><link rel="stylesheet" href="entrance.css?v=2">
 </head>
 <body>
  <div class="aurora" aria-hidden="true"></div><div class="moon-glow" aria-hidden="true"></div>
  <div class="snow-hill hill-back" aria-hidden="true"></div><div class="snow-hill hill-front" aria-hidden="true"></div>
  <canvas id="snow" aria-hidden="true"></canvas>
- <button id="music-toggle" class="music-toggle" aria-label="Bật nhạc Love" aria-pressed="false" type="button"><span aria-hidden="true">♪</span></button>
- <main>
+ <section id="entrance" class="entrance" aria-labelledby="entrance-title">
+  <p class="eyebrow">MỘT BÍ MẬT NHỎ DÀNH CHO EM BÉ FCC</p>
+  <h1 id="entrance-title">Mở khóa<br>nhớ thương.</h1>
+  <div class="heart-stage">
+   <button id="unlock-heart" class="heart-lock" type="button" aria-label="Chạm vào khuôn mặt xã để mở khóa trái tim và bật nhạc">
+    <svg viewBox="-15 -95 330 390" aria-hidden="true">
+     <defs>
+      <linearGradient id="lock-metal" x2="1" y2="1"><stop stop-color="#f9fdff"/><stop offset=".3" stop-color="#acd0f2"/><stop offset=".5" stop-color="#fff3fb"/><stop offset=".8" stop-color="#8eafd6"/><stop offset="1" stop-color="#eff8ff"/></linearGradient>
+      <path id="heart-outline" d="M150 268C130 245 5 164 5 80C5 7 98-16 150 45C202-16 295 7 295 80C295 164 170 245 150 268Z"/>
+      <clipPath id="portrait-heart"><use href="#heart-outline"/></clipPath>
+     </defs>
+     <path class="lock-shackle" d="M95 24V-18C95-89 205-89 205-18V24" fill="none" stroke="url(#lock-metal)" stroke-width="20" stroke-linecap="round"/>
+     <use href="#heart-outline" fill="#d5e7f7" stroke="#718db4" stroke-width="17"/>
+     <image href="portrait.jpg" x="0" y="-190" width="300" height="617" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait-heart)"/>
+     <use href="#heart-outline" fill="none" stroke="url(#lock-metal)" stroke-width="12"/>
+     <use href="#heart-outline" fill="none" stroke="#ffffffa6" stroke-width="2"/>
+    </svg>
+    <span class="lock-glint glint-one">✦</span><span class="lock-glint glint-two">✧</span>
+   </button>
+   <div class="kuromi-guide" aria-hidden="true"><img src="kuromi-guide.svg" alt="" width="210" height="180"><span class="guide-bubble">Chạm vào mặt xã<br>để mở nha <b>♡</b></span></div>
+  </div>
+  <p class="entrance-note" id="entrance-note">Có một chút mùa đông đang chờ em…</p>
+ </section>
+ <div id="snow-throw" class="snow-throw" hidden aria-hidden="true"><div class="flying-snowball"></div><div class="snow-splat"></div><div class="snow-mist"></div><span class="snow-oops">Ú òa! Dính tuyết rồi ♡</span></div>
+ <button id="music-toggle" class="music-toggle" aria-label="Bật nhạc Love" aria-pressed="false" type="button" hidden><span aria-hidden="true">♪</span></button>
+ <main id="gift-content" hidden>
   <header class="intro">
    <p class="eyebrow">MỘT MÓN QUÀ DÀNH RIÊNG CHO EM BÉ FCC</p>
    <h1 id="headline">Một chiếc ôm,<br>gửi vào mùa đông.</h1>
@@ -60,7 +84,7 @@
    <div class="card-stamp" aria-hidden="true"><span>♡</span><small>WITH LOVE</small></div>
   </article>
  </dialog>
- <audio id="music" src="love.m4a" preload="auto" autoplay loop></audio>
- <script src="app.js" defer></script>
+ <audio id="music" src="love.m4a" preload="auto" loop></audio>
+ <script src="app.js?v=2" defer></script>
 </body>
 </html>
