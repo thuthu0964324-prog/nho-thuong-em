@@ -6,7 +6,7 @@
  <meta name="theme-color" content="#203c60">
  <meta name="description" content="Một chiếc sweater Kuromi, một tấm thiệp nhỏ và thật nhiều nhớ thương gửi em bé FCC.">
  <title>Nhớ thương em · Một chiếc ôm mùa đông</title>
- <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css?v=2"><link rel="stylesheet" href="entrance.css?v=3">
+ <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css?v=2"><link rel="stylesheet" href="entrance.css?v=3"><link rel="stylesheet" href="memories.css?v=4">
 </head>
 <body>
  <div class="aurora" aria-hidden="true"></div><div class="moon-glow" aria-hidden="true"></div>
@@ -59,6 +59,7 @@
      <div class="sweater-halo" aria-hidden="true"></div>
      <img class="sweater" src="sweater.svg" alt="Chiếc sweater màu kem mềm mại, họa tiết Kuromi, trái tim tím và những mũi len nhỏ" width="600" height="580">
      <span class="tiny-heart heart-one" aria-hidden="true">♡</span><span class="tiny-heart heart-two" aria-hidden="true">✧</span>
+     <button id="open-sweater" class="open-sweater" type="button" aria-label="Mở áo khoác để xem 5 tấm ảnh của chúng mình"><span>Mở áo khoác <i aria-hidden="true">♡ ↗</i></span></button>
     </div>
     <button class="envelope" id="read-letter" type="button" aria-label="Đọc tấm thiệp Nhớ thương em">
      <span class="envelope-back"></span><span class="letter-peek"><b>Nhớ thương em</b><small>Một chút yêu thương từ xã thúi ♡</small></span><span class="envelope-front"></span><span class="envelope-flap"></span><span class="heart-seal" aria-hidden="true">♥</span><span class="letter-caption">Một tấm thiệp nhỏ cho em <span aria-hidden="true">↗</span></span>
@@ -84,7 +85,28 @@
    <div class="card-stamp" aria-hidden="true"><span>♡</span><small>WITH LOVE</small></div>
   </article>
  </dialog>
+ <dialog id="memories" aria-labelledby="memories-title">
+  <section class="memory-room">
+   <button id="close-memories" class="close-memories" type="button" aria-label="Cất ảnh vào áo">×</button>
+   <p class="memory-kicker">GIẤU TRONG CHIẾC ÁO, LÀ CHÚNG MÌNH</p>
+   <h2 id="memories-title">Những chiếc ôm còn mãi.</h2>
+   <div class="memory-stage" id="memory-stage">
+    <div class="memory-glow" aria-hidden="true"></div>
+    <figure class="memory-slide active" aria-hidden="false"><img data-src="memory-1.jpg" alt="Hai đứa bên nhau, đội mũ bảo hiểm trước cổng nhà"><figcaption>Mình ở cạnh nhau ♡</figcaption></figure>
+    <figure class="memory-slide" aria-hidden="true"><img data-src="memory-2.jpg" alt="Hai đứa tạo dáng đáng yêu trong buổi chụp ảnh"><figcaption>Thương cả những điều bé xíu ♡</figcaption></figure>
+    <figure class="memory-slide" aria-hidden="true"><img data-src="memory-3.jpg" alt="Khoảnh khắc hai đứa trêu nhau và chụp ảnh sát mặt"><figcaption>Nhí nhố cùng em ♡</figcaption></figure>
+    <figure class="memory-slide" aria-hidden="true"><img data-src="memory-4.jpg" alt="Hai đứa cùng đội mũ bảo hiểm và làm mặt dễ thương"><figcaption>Đi đâu cũng muốn có em ♡</figcaption></figure>
+    <figure class="memory-slide" aria-hidden="true"><img data-src="memory-5.jpg" alt="Hai đứa đứng bên nhau trước phông nền đầy sao"><figcaption>Em là ngôi sao của xã ♡</figcaption></figure>
+    <span class="memory-star star-a" aria-hidden="true">✧</span><span class="memory-star star-b" aria-hidden="true">✦</span><span class="memory-star star-c" aria-hidden="true">♡</span>
+   </div>
+   <nav class="memory-controls" aria-label="Chuyển ảnh kỷ niệm">
+    <button id="memory-prev" type="button" aria-label="Ảnh trước">‹</button><span id="memory-count" aria-live="polite">01 / 05</span><button id="memory-next" type="button" aria-label="Ảnh tiếp theo">›</button><button id="memory-play" type="button" aria-label="Tạm dừng chuyển ảnh" aria-pressed="true">Ⅱ</button>
+   </nav>
+   <p class="memory-footnote">Một chiếc áo giữ ấm. Một chút chúng mình giữ thương.</p>
+  </section>
+ </dialog>
  <audio id="music" src="love.m4a" preload="auto" loop></audio>
  <script src="app.js?v=2" defer></script>
+ <script src="memories.js?v=4" defer></script>
 </body>
 </html>
