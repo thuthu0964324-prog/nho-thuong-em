@@ -3,7 +3,7 @@
  const slides=[...album.querySelectorAll('.memory-slide')];
  let index=0,timer=null,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,touchX=null;
  function stop(){clearInterval(timer);timer=null}
- function schedule(){stop();if(album.open&&playing&&!document.hidden)timer=setInterval(()=>show(index+1),4800)}
+ function schedule(){stop();if(album.open&&playing&&!document.hidden)timer=setInterval(()=>show(index+1),4000)}
  function show(next){
   const previous=index;index=(next+slides.length)%slides.length;
   slides.forEach((slide,i)=>{slide.classList.toggle('active',i===index);slide.classList.toggle('leaving',i===previous&&previous!==index);slide.setAttribute('aria-hidden',String(i!==index))});
